@@ -1,0 +1,69 @@
+.game-play {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  background: var(--surface);
+}
+
+.game-play-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  min-height: 48px;
+  background: var(--surface-container);
+  border-bottom: 2px solid var(--outline-variant);
+  flex-shrink: 0;
+}
+
+.game-play-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: var(--on-surface);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.game-play-back:hover {
+  background: var(--surface-container-highest);
+}
+
+.game-play-fullscreen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-small);
+  background: transparent;
+  color: var(--on-surface);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.game-play-fullscreen:hover {
+  background: var(--surface-container-highest);
+}
+
+.game-play-frame-wrapper {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+
+.game-play-iframe {
+  flex: 1;
+  width: 100%;
+  border: none;
+  background: #000;
+}

@@ -1,0 +1,127 @@
+.game-grid-with-header {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.game-grid-header-graphic {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 24px 24px 16px;
+  flex-shrink: 0;
+}
+
+.game-grid-header-graphic svg {
+  width: 32px;
+  height: 32px;
+  color: var(--primary);
+}
+
+.game-grid-header-label {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--on-surface);
+  letter-spacing: 0.05em;
+}
+
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 24px;
+  padding: 24px;
+  overflow-y: auto;
+  flex: 1;
+  align-content: start;
+}
+
+.game-cover-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-medium);
+  background: var(--surface-container-highest);
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  align-self: start;
+}
+
+.game-cover-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--elevation-2);
+}
+
+.game-cover-image {
+  width: 100%;
+  aspect-ratio: 600 / 900;
+  object-fit: cover;
+  background: var(--surface-container);
+  flex-shrink: 0;
+}
+
+.game-cover-title {
+  padding: 12px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--on-surface);
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.game-grid-empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.game-grid-empty-graphic {
+  width: 200px;
+  height: 200px;
+  color: var(--on-surface-variant);
+  margin-bottom: 24px;
+}
+
+.game-grid-empty-graphic svg {
+  width: 100%;
+  height: 100%;
+}
+
+.game-grid-empty-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--on-surface);
+  margin: 0 0 8px;
+}
+
+.game-grid-empty-desc {
+  font-size: 1rem;
+  color: var(--on-surface-variant);
+  margin: 0 0 24px;
+}
+
+.game-grid-empty-btn {
+  padding: 14px 32px;
+  border: none;
+  border-radius: var(--radius-large);
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.game-grid-empty-btn:hover {
+  opacity: 0.9;
+}

@@ -1,0 +1,480 @@
+.store {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px 48px 48px;
+}
+
+.store-header-graphic {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--outline-variant);
+}
+
+.store-header-graphic svg {
+  width: 32px;
+  height: 32px;
+  color: var(--primary);
+}
+
+.store-header-label {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--on-surface);
+  letter-spacing: 0.05em;
+}
+
+.store-section {
+  margin-bottom: 48px;
+}
+
+.store-section-title {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 16px;
+}
+
+.store-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.store-section-header .store-section-title {
+  margin-bottom: 0;
+}
+
+.browse-more-btn {
+  padding: 6px 12px;
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-small);
+  background: transparent;
+  color: var(--on-surface-variant);
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.browse-more-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+/* Featured carousel */
+.featured-carousel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.carousel-arrow {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: var(--radius-full);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.carousel-arrow:hover:not(:disabled) {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.carousel-arrow:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.featured-card {
+  flex: 1;
+  display: flex;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-medium);
+  background: var(--surface-container-high);
+  cursor: pointer;
+  overflow: hidden;
+  text-align: left;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.featured-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--elevation-2);
+}
+
+.featured-main {
+  display: flex;
+  width: 100%;
+  min-height: 280px;
+}
+
+.featured-image {
+  width: 616px;
+  min-width: 460px;
+  background-size: cover;
+  background-position: center;
+}
+
+.featured-details {
+  flex: 1;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.featured-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--on-surface);
+  margin: 0 0 16px;
+}
+
+.featured-thumbnails {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.featured-thumb {
+  aspect-ratio: 616/353;
+  background-size: cover;
+  background-position: center;
+  border-radius: var(--radius-small);
+}
+
+.featured-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.featured-tag {
+  padding: 4px 10px;
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  color: var(--on-surface-variant);
+}
+
+.featured-action {
+  margin-top: auto;
+}
+
+.featured-get-btn {
+  padding: 10px 24px;
+  border: none;
+  border-radius: var(--radius-medium);
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.featured-get-btn:hover {
+  opacity: 0.9;
+}
+
+.featured-in-library {
+  font-size: 0.875rem;
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.carousel-indicators {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.indicator-dot {
+  width: 24px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--outline-variant);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.indicator-dot:hover {
+  background: var(--on-surface-variant);
+}
+
+.indicator-dot--active {
+  background: var(--primary);
+}
+
+/* Browse section */
+.browse-grid-full {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.browse-tile {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-medium);
+  background: var(--surface-container-high);
+  cursor: pointer;
+  overflow: hidden;
+  text-align: left;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.browse-tile:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--elevation-2);
+}
+
+.browse-tile-image {
+  aspect-ratio: 616/353;
+  background-size: cover;
+  background-position: center;
+}
+
+.browse-tile-info {
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.browse-tile-title {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--on-surface);
+}
+
+.browse-tile-get {
+  align-self: flex-start;
+  padding: 6px 12px;
+  border: none;
+  border-radius: var(--radius-small);
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.browse-tile-get:hover {
+  opacity: 0.9;
+}
+
+.browse-tile-badge {
+  font-size: 0.75rem;
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.browse-tile-badge--library {
+  color: var(--primary);
+}
+
+/* Store game detail page */
+.store-detail {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px 48px 48px;
+}
+
+.store-detail-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: var(--on-surface-variant);
+  margin-bottom: 8px;
+}
+
+.breadcrumb-link {
+  background: none;
+  border: none;
+  color: var(--primary);
+  cursor: pointer;
+  font-size: inherit;
+  padding: 0;
+}
+
+.breadcrumb-link:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb-sep {
+  opacity: 0.6;
+}
+
+.store-detail-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--on-surface);
+  margin: 0 0 24px;
+}
+
+.store-detail-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.store-detail-media {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.store-detail-main-image {
+  aspect-ratio: 16/9;
+  background-size: cover;
+  background-position: center;
+  border-radius: var(--radius-medium);
+}
+
+.store-detail-gallery {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.gallery-arrow {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--surface-container-highest);
+  color: var(--on-surface);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.gallery-thumbs {
+  flex: 1;
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+}
+
+.gallery-thumb {
+  flex-shrink: 0;
+  width: 120px;
+  aspect-ratio: 616/353;
+  background-size: cover;
+  background-position: center;
+  border-radius: var(--radius-small);
+}
+
+.store-detail-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.store-detail-cover {
+  aspect-ratio: 460/215;
+  background-size: cover;
+  background-position: center;
+  border-radius: var(--radius-medium);
+}
+
+.store-detail-desc {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--on-surface-variant);
+  margin: 0;
+}
+
+.store-detail-meta {
+  font-size: 0.8rem;
+  color: var(--on-surface-variant);
+}
+
+.store-detail-meta p {
+  margin: 4px 0;
+}
+
+.store-detail-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.tags-label {
+  font-size: 0.75rem;
+  color: var(--on-surface-variant);
+  margin-right: 4px;
+}
+
+.info-tag {
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  background: var(--surface-container-highest);
+  color: var(--primary);
+  font-size: 0.75rem;
+}
+
+.store-detail-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.store-get-btn {
+  padding: 14px 24px;
+  border: none;
+  border-radius: var(--radius-medium);
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.store-get-btn:hover {
+  opacity: 0.9;
+}
+
+.in-library-badge {
+  font-size: 0.9rem;
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.store-back-btn {
+  padding: 10px 16px;
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-medium);
+  background: transparent;
+  color: var(--on-surface-variant);
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.store-back-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
